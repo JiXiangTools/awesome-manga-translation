@@ -19,6 +19,7 @@ A curated, neutral index of open-source pipelines, desktop scanlation editors, b
 - **[dmMaze/BallonsTranslator](https://github.com/dmMaze/BallonsTranslator)** — Deep-learning-assisted comic translator and interactive desktop editor for scanlation teams needing manual box and font adjustments.
 - **[kha-white/mokuro](https://github.com/kha-white/mokuro)** — Generates selectable HTML text overlays for raw Japanese manga volumes; ideal for Japanese learners pairing with Yomitan/Yomichan.
 - **[Koharu](https://github.com/mayocream/koharu)** — Local-first manga translation application supporting offline/local LLM backends.
+- [Nola Translator](https://github.com/CerealAxis/Nola-Translator) — Desktop comic translator with configurable detection, OCR, translation and inpainting models, editable text boxes and page export.
 
 ---
 
